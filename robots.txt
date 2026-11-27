@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+# Podgląd nowej strony Stoczek 1929 - strony mają noindex
